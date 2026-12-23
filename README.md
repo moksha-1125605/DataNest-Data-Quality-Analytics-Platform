@@ -1,2 +1,3 @@
 # DataNest-Data Quality Analytics Platform
-A web-based platform for automated data quality assessment, exploratory data analysis, interactive visualization, and ML dataset readiness analysis.
+DataNest is a full-stack web application that helps users inspect CSV datasets, identify common data-quality issues, explore statistical characteristics, and understand their data through interactive visualizations.
+MVP stack: React, Vite, Tailwind CSS, FastAPI, Pandas, NumPy, SQLAlchemy, and PostgreSQL.
